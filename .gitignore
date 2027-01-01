@@ -1,0 +1,7 @@
+.env
+aether.log
+LOG_PATH
+__pycache__/
+dist/
+build/
+*.spec
